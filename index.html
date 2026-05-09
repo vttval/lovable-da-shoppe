@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Louvavél</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <section>
+        <div class="base-container">
+            <div>
+                <h1>Louvável, a paródia</h1>
+                <p>altamente inspirado no amiguinho prático, grande amigo do FrontEnd Developer</p>
+            </div>
+            <div>
+                <input type="text" id="input" placeholder="sobre oque será seu site?">
+                <button onclick="generate()" id="generate">de vida a sua ideia!</button>
+            </div>
+        </div>
+        <div id="result">
+            <p id="p-result">aqui está seu resultado:</p>
+            <p id="code-result"></p>
+            <iframe class="site-frame" src="" frameborder="0"></iframe>
+        </div>
+    </section>
+
+</body>
+
+<script src="scripts.js"></script>
+
+</html>

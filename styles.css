@@ -1,0 +1,137 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Oswald', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #bd73dd;
+    color: #FFFFFF;
+}
+
+.base-container {
+    display:flex;
+    align-items: center;
+
+    background: rgba(73, 0, 107, 0.9);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7.8px);
+    -webkit-backdrop-filter: blur(7.8px);
+    border: 1px solid rgba(73, 0, 107, 0.25);
+
+    height: 95vh;
+    width: 95vw;
+}
+
+section {
+    display: flex;
+    height: 95vh;
+    width: 95vw;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    top: 20px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    position: absolute;
+    top: 5%;
+    left: 10%;
+
+}
+
+p {
+    font-size: 1rem;
+    position: absolute;
+    top: 11%;
+    left: 10%;
+}
+
+#input {
+    background-color: #FFFFFF;
+    color: #49006b;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    position: absolute;
+    
+    height: 8%;
+    top: 16%;
+    left: 10%;
+    width: 80%;
+
+    border-radius: 20px;
+}
+
+#generate {
+    background-color: #FFFFFF;
+    color: #49006b;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    position: absolute;
+    top: 25%;
+    left: 10%;
+    width: 80%;
+    height: 45px;
+    border-radius: 10px;
+
+    transition: all 0.3s ease;
+}
+
+#generate:hover {
+    transform: scale(1.01);
+}
+
+#result {
+    background-color: #FFFFFF;
+    display: flex;
+    position: absolute;
+    width: 85vw;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+
+    border-radius: 0px 0px 16px 16px;
+    top: 35%;
+    width: 100%;
+    height: 65%;
+}
+
+#p-result {
+    display: flex;
+    color: black;
+    font-size: 1rem;
+    position: absolute;
+    top: 3.5%;
+}
+
+#code-result {
+    width: 28%;
+    height: 85%;
+    position: absolute;
+    left: 3%;
+    /* top: 20%; */
+    color: black;
+    background: rgba(73, 0, 107, 0.9);
+    padding: 20px;
+    border-radius: 20px;
+    overflow: auto;
+}
+
+.site-frame {
+    width: 65%;
+    height: 540px;
+    /* width: 800px;
+    height: 540px; */
+    position: absolute;
+    right: 0.3%;
+
+}
